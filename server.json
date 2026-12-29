@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.eagizoku-netizen/precise-astrology-chart-calculator",
+  "description": "Precise astrology charts from the JPL ephemeris: natal, transits, synastry, composite, saved chart tokens.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/eagizoku-netizen/precise-astrology-chart-calculator",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://precise-astrology-chart-calculator.mcpize.run/mcp"
+    }
+  ]
+}
